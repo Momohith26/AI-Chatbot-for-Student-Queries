@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Is anyone there?"],
+      "responses": ["Hello! Welcome to the College FAQ bot. How can I help you today?", "Hi there! What information are you looking for?"]
+    },
+    {
+      "tag": "admissions",
+      "patterns": ["How do I apply?", "What is the admission process?", "When do admissions start?", "How to join the college?"],
+      "responses": ["Admissions are handled online through our main portal. You need to submit your 12th-grade marks and entrance exam scores.", "To apply, please visit the 'Admissions' tab on the college website and fill out the application form."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee structure?", "How much is the tuition fee?", "Tell me about hostel fees.", "How much does it cost?"],
+      "responses": ["Tuition fees vary by department. Generally, it ranges from $2,000 to $5,000 per semester. Please check the official brochure for exact numbers.", "Detailed fee structures, including hostel and mess fees, are available in the college prospectus."]
+    },
+    {
+      "tag": "internships",
+      "patterns": ["Do you provide internships?", "How do I get a 90-day internship?", "Are internships mandatory?", "Internship diary format"],
+      "responses": ["Yes, internships are highly encouraged! For mandatory 90-day internships, students must coordinate with the placement cell and maintain a daily internship diary.", "Our placement cell helps secure internships in the 6th and 7th semesters."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["What is the highest package?", "Who are the top recruiters?", "Placement statistics", "Do companies visit the campus?"],
+      "responses": ["Our top recruiters include TCS, Infosys, Amazon, and local tech startups. The highest package last year was 15 LPA.", "We have a 92% placement record. Top tier IT and core companies visit the campus annually."]
+    }
+  ]
+}
